@@ -2,7 +2,7 @@
   "meta": {
     "app": "TrendHustler",
     "tagline": "Your plug for AI trends nobody's seen yet.",
-    "generatedAt": "2026-12-12T21:11:41.079Z",
+    "generatedAt": "2026-12-13T20:32:46.091Z",
     "windows": {
       "nowDays": 2,
       "baseDays": 7
@@ -63,33 +63,33 @@
         "label": "Google News"
       }
     ],
-    "runtimeMs": 11827
+    "runtimeMs": 10884
   },
   "market": {
-    "generatedAt": "2026-12-12T21:11:41.079Z",
-    "totalTickers": 47,
+    "generatedAt": "2026-12-13T20:32:46.091Z",
+    "totalTickers": 48,
     "counts": {
-      "STRONG_BUY": 8,
-      "BUY": 19,
-      "HOLD": 3,
-      "SELL": 17,
-      "RUG": 0
+      "STRONG_BUY": 7,
+      "BUY": 17,
+      "HOLD": 1,
+      "SELL": 20,
+      "RUG": 3
     },
-    "fearGreed": 39,
+    "fearGreed": 40,
     "sentiment": "FEAR",
     "hottestGem": {
-      "symbol": "MEMORY",
-      "label": "Agent Memory"
+      "symbol": "COMPUTERUSE",
+      "label": "Computer Use / Browser Agents"
     },
     "topMover": {
-      "symbol": "QUANT",
-      "label": "Quantization",
-      "change": 74
+      "symbol": "GPT63",
+      "label": "Gpt-6.3",
+      "change": 76
     },
     "biggestDump": {
-      "symbol": "RL",
-      "label": "RL / RLHF",
-      "change": -59
+      "symbol": "WORLDMODEL",
+      "label": "World Models",
+      "change": -60
     }
   },
   "tickers": [
@@ -99,60 +99,59 @@
       "emerging": false,
       "stage": "RISING",
       "signal": "BUY",
-      "dailyChangePct": 32,
-      "saturationPct": 21,
-      "devVelocityPct": 23,
-      "hypeVelocityPct": 70,
-      "postingWindowDays": 6,
+      "dailyChangePct": 41,
+      "saturationPct": 14,
+      "devVelocityPct": 37,
+      "hypeVelocityPct": 58,
+      "postingWindowDays": 8,
       "confidence": "high",
       "breakdown": {
-        "hackernews": 29,
-        "github": 2,
-        "huggingface": 2,
-        "devto": 21,
-        "producthunt": 3,
-        "youtube": 15
+        "hackernews": 41,
+        "github": 1,
+        "huggingface": 4,
+        "devto": 26,
+        "youtube": 20
       },
       "news": {
-        "now": 67,
-        "base": 27
+        "now": 49,
+        "base": 37
       },
       "evidence": [
         {
           "source": "huggingface",
           "title": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
           "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-          "points": 1548
+          "points": 1600
         },
         {
           "source": "github",
           "title": "51bodila/awesome-chatgpt-trading",
           "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-          "points": 809
+          "points": 982
         },
         {
           "source": "huggingface",
           "title": "ukisai/Swift-Qwen4-35B-A3B",
           "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-          "points": 285
+          "points": 392
         },
         {
-          "source": "github",
-          "title": "Carm1ne6/jailbreak-every-ai",
-          "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
-          "points": 69
+          "source": "huggingface",
+          "title": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+          "points": 322
         },
         {
           "source": "hackernews",
           "title": "Show HN: No Slop UI",
           "url": "https://no-slop-ui.dev/",
-          "points": 31
+          "points": 193
         },
         {
-          "source": "devto",
-          "title": "Apple's free on-device model as a Strands agent backend: CLI, Python and Rust",
-          "url": "https://dev.to/aws-heroes/apples-free-on-device-model-as-a-strands-agent-backend-cli-python-and-rust-19i3",
-          "points": 13
+          "source": "huggingface",
+          "title": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "points": 143
         }
       ],
       "price": 9999
@@ -163,123 +162,60 @@
       "emerging": false,
       "stage": "RISING",
       "signal": "BUY",
-      "dailyChangePct": 59,
-      "saturationPct": 4,
-      "devVelocityPct": 63,
-      "hypeVelocityPct": 2,
-      "postingWindowDays": 52,
+      "dailyChangePct": 55,
+      "saturationPct": 0,
+      "devVelocityPct": 59,
+      "hypeVelocityPct": -28,
+      "postingWindowDays": 60,
       "confidence": "high",
       "breakdown": {
-        "hackernews": 5,
-        "huggingface": 27,
-        "devto": 4
+        "hackernews": 3,
+        "huggingface": 25,
+        "devto": 6
       },
       "news": {
-        "now": 9,
-        "base": 29
+        "now": 1,
+        "base": 24
       },
       "evidence": [
         {
           "source": "huggingface",
           "title": "Qwen/Qwen4-35B-A3B",
           "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "points": 8852
+          "points": 9209
         },
         {
           "source": "huggingface",
           "title": "unsloth/Qwen4-35B-A3B-GGUF",
           "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-          "points": 3561
+          "points": 3710
         },
         {
           "source": "huggingface",
           "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
           "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-          "points": 3225
+          "points": 3424
         },
         {
           "source": "huggingface",
           "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
           "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-          "points": 1914
+          "points": 2035
         },
         {
           "source": "huggingface",
           "title": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
           "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-          "points": 1636
+          "points": 1665
         },
         {
           "source": "huggingface",
           "title": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
           "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-          "points": 1548
+          "points": 1600
         }
       ],
-      "price": 8376
-    },
-    {
-      "symbol": "CLAUDE",
-      "label": "Claude / Anthropic",
-      "emerging": false,
-      "stage": "RISING",
-      "signal": "BUY",
-      "dailyChangePct": 33,
-      "saturationPct": 19,
-      "devVelocityPct": 29,
-      "hypeVelocityPct": 39,
-      "postingWindowDays": 10,
-      "confidence": "high",
-      "breakdown": {
-        "hackernews": 20,
-        "github": 2,
-        "devto": 13,
-        "producthunt": 1,
-        "youtube": 4
-      },
-      "news": {
-        "now": 39,
-        "base": 50
-      },
-      "evidence": [
-        {
-          "source": "hackernews",
-          "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-          "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-          "points": 532
-        },
-        {
-          "source": "github",
-          "title": "Carm1ne6/jailbreak-every-ai",
-          "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
-          "points": 69
-        },
-        {
-          "source": "github",
-          "title": "priyankavergadia/fde-cookbook",
-          "url": "https://github.com/priyankavergadia/fde-cookbook",
-          "points": 65
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
-          "url": "https://github.com/A79-ai/ampup-memory",
-          "points": 12
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: Box2D v3 fluids via liquidfun in WASM SIMD and workers",
-          "url": "https://birchlabs.co.uk/mizuha-cosmos/",
-          "points": 9
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: Kennelbench – Which language is the most token-efficient for CRUD apps?",
-          "url": "https://www.kennelbench.pet/",
-          "points": 7
-        }
-      ],
-      "price": 7883
+      "price": 7287
     },
     {
       "symbol": "EVALS",
@@ -287,17 +223,16 @@
       "emerging": false,
       "stage": "COOLING",
       "signal": "SELL",
-      "dailyChangePct": -37,
+      "dailyChangePct": -40,
       "saturationPct": 0,
-      "devVelocityPct": -37,
+      "devVelocityPct": -40,
       "hypeVelocityPct": -4,
       "postingWindowDays": 60,
       "confidence": "high",
       "breakdown": {
-        "hackernews": 11,
-        "github": 1,
+        "hackernews": 10,
         "huggingface": 10,
-        "devto": 12
+        "devto": 15
       },
       "news": {
         "now": 0,
@@ -308,40 +243,161 @@
           "source": "huggingface",
           "title": "Qwen/Qwen4-35B-A3B",
           "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "points": 8852
+          "points": 9209
         },
         {
           "source": "huggingface",
           "title": "facebook/sam3",
           "url": "https://huggingface.co/facebook/sam3",
-          "points": 8495
+          "points": 8552
         },
         {
           "source": "huggingface",
           "title": "meta-llama/Meta-Llama-3-8B-Instruct",
           "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
-          "points": 7209
+          "points": 7261
         },
         {
           "source": "huggingface",
           "title": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-          "points": 5840
+          "points": 5893
         },
         {
           "source": "huggingface",
           "title": "thinkingmachines/Inkling-2-Mini",
           "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-          "points": 4303
+          "points": 4347
         },
         {
           "source": "huggingface",
           "title": "Amazon-FMR/Ergo",
           "url": "https://huggingface.co/Amazon-FMR/Ergo",
-          "points": 3076
+          "points": 3115
         }
       ],
-      "price": 7223
+      "price": 6579
+    },
+    {
+      "symbol": "CLAUDE",
+      "label": "Claude / Anthropic",
+      "emerging": false,
+      "stage": "RISING",
+      "signal": "BUY",
+      "dailyChangePct": 22,
+      "saturationPct": 19,
+      "devVelocityPct": 19,
+      "hypeVelocityPct": 28,
+      "postingWindowDays": 13,
+      "confidence": "high",
+      "breakdown": {
+        "hackernews": 17,
+        "devto": 12,
+        "youtube": 5
+      },
+      "news": {
+        "now": 29,
+        "base": 52
+      },
+      "evidence": [
+        {
+          "source": "hackernews",
+          "title": "Ask HN: Has anyone written a complex software system with Claude?",
+          "url": "https://news.ycombinator.com/item?id=50876719",
+          "points": 36
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: Kennelbench – Which language is the most token-efficient for CRUD apps?",
+          "url": "https://www.kennelbench.pet/",
+          "points": 9
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: Box2D v3 fluids via liquidfun in WASM SIMD and workers",
+          "url": "https://birchlabs.co.uk/mizuha-cosmos/",
+          "points": 9
+        },
+        {
+          "source": "hackernews",
+          "title": "Ask HN: I've noticed a sudden uptick in change in privacy policies",
+          "url": "https://news.ycombinator.com/item?id=50861423",
+          "points": 7
+        },
+        {
+          "source": "devto",
+          "title": "I Built a Free AI Designer That Puts Giant Type Behind Your Head. It's Open Source and Runs in Claude",
+          "url": "https://dev.to/elliot_brenya/i-built-a-free-ai-designer-that-puts-giant-type-behind-your-head-its-open-source-and-runs-in-4kni",
+          "points": 7
+        },
+        {
+          "source": "hackernews",
+          "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+          "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+          "points": 5
+        }
+      ],
+      "price": 6356
+    },
+    {
+      "symbol": "MOE",
+      "label": "Mixture of Experts",
+      "emerging": false,
+      "stage": "RISING",
+      "signal": "BUY",
+      "dailyChangePct": 72,
+      "saturationPct": 1,
+      "devVelocityPct": 74,
+      "hypeVelocityPct": -11,
+      "postingWindowDays": 60,
+      "confidence": "high",
+      "breakdown": {
+        "huggingface": 20,
+        "devto": 4
+      },
+      "news": {
+        "now": 1,
+        "base": 10
+      },
+      "evidence": [
+        {
+          "source": "huggingface",
+          "title": "thinkingmachines/Inkling-2-Mini",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "points": 4347
+        },
+        {
+          "source": "huggingface",
+          "title": "Amazon-FMR/Ergo",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "points": 3115
+        },
+        {
+          "source": "huggingface",
+          "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "points": 2035
+        },
+        {
+          "source": "huggingface",
+          "title": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+          "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+          "points": 1600
+        },
+        {
+          "source": "huggingface",
+          "title": "openbmb/MiniCPM5-15B-A2.5B",
+          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+          "points": 1300
+        },
+        {
+          "source": "huggingface",
+          "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+          "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+          "points": 1092
+        }
+      ],
+      "price": 6218
     },
     {
       "symbol": "QUANT",
@@ -349,17 +405,15 @@
       "emerging": false,
       "stage": "RISING",
       "signal": "BUY",
-      "dailyChangePct": 74,
+      "dailyChangePct": 69,
       "saturationPct": 0,
-      "devVelocityPct": 74,
+      "devVelocityPct": 69,
       "hypeVelocityPct": -2,
       "postingWindowDays": 60,
       "confidence": "high",
       "breakdown": {
-        "hackernews": 2,
-        "github": 1,
-        "huggingface": 19,
-        "devto": 1
+        "hackernews": 1,
+        "huggingface": 20
       },
       "news": {
         "now": 0,
@@ -370,99 +424,40 @@
           "source": "huggingface",
           "title": "unsloth/Qwen4-35B-A3B-GGUF",
           "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-          "points": 3561
+          "points": 3710
         },
         {
           "source": "huggingface",
           "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
           "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-          "points": 3225
+          "points": 3424
         },
         {
           "source": "huggingface",
           "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
           "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-          "points": 1914
+          "points": 2035
         },
         {
           "source": "huggingface",
           "title": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
           "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-          "points": 1636
+          "points": 1665
         },
         {
           "source": "huggingface",
           "title": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
           "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-          "points": 1548
+          "points": 1600
         },
         {
           "source": "huggingface",
           "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
           "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-          "points": 977
+          "points": 1092
         }
       ],
-      "price": 6781
-    },
-    {
-      "symbol": "MOE",
-      "label": "Mixture of Experts",
-      "emerging": false,
-      "stage": "RISING",
-      "signal": "BUY",
-      "dailyChangePct": 69,
-      "saturationPct": 4,
-      "devVelocityPct": 69,
-      "hypeVelocityPct": 18,
-      "postingWindowDays": 23,
-      "confidence": "high",
-      "breakdown": {
-        "huggingface": 18
-      },
-      "news": {
-        "now": 5,
-        "base": 5
-      },
-      "evidence": [
-        {
-          "source": "huggingface",
-          "title": "thinkingmachines/Inkling-2-Mini",
-          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-          "points": 4303
-        },
-        {
-          "source": "huggingface",
-          "title": "Amazon-FMR/Ergo",
-          "url": "https://huggingface.co/Amazon-FMR/Ergo",
-          "points": 3076
-        },
-        {
-          "source": "huggingface",
-          "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-          "points": 1914
-        },
-        {
-          "source": "huggingface",
-          "title": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-          "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-          "points": 1548
-        },
-        {
-          "source": "huggingface",
-          "title": "openbmb/MiniCPM5-15B-A2.5B",
-          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-          "points": 1288
-        },
-        {
-          "source": "huggingface",
-          "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-          "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-          "points": 977
-        }
-      ],
-      "price": 6219
+      "price": 6044
     },
     {
       "symbol": "CODEGEN",
@@ -470,40 +465,374 @@
       "emerging": false,
       "stage": "RISING",
       "signal": "BUY",
-      "dailyChangePct": 30,
+      "dailyChangePct": 32,
       "saturationPct": 1,
-      "devVelocityPct": 31,
-      "hypeVelocityPct": -1,
+      "devVelocityPct": 33,
+      "hypeVelocityPct": -3,
       "postingWindowDays": 60,
       "confidence": "high",
       "breakdown": {
-        "hackernews": 16,
+        "hackernews": 19,
         "huggingface": 1,
-        "devto": 9,
-        "youtube": 1
+        "devto": 7
       },
       "news": {
         "now": 1,
-        "base": 6
+        "base": 5
       },
       "evidence": [
         {
           "source": "huggingface",
           "title": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
           "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-          "points": 1548
+          "points": 1600
         },
         {
           "source": "hackernews",
-          "title": "Show HN: Pandra – Declarative, portable, and reproducible AI agents",
-          "url": "https://github.com/pandra-io/pandra/",
+          "title": "The Superpowers plugin is probably making your AI coding agent worse",
+          "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+          "points": 9
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: Prismio, a systems language with no GC, free() or lifetime annotations",
+          "url": "https://prismio.org",
+          "points": 4
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: Owl my fork of Proton's Lumo Code",
+          "url": "https://github.com/NemesisHubris/owl",
+          "points": 4
+        },
+        {
+          "source": "hackernews",
+          "title": "Proneia, a coding agent that only asks the model when it's wrong",
+          "url": "https://github.com/Inas1234/proneia",
+          "points": 4
+        },
+        {
+          "source": "hackernews",
+          "title": "The Superpowers plugin is probably making your AI coding agent worse",
+          "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+          "points": 3
+        }
+      ],
+      "price": 5779
+    },
+    {
+      "symbol": "LOCALLLM",
+      "label": "Local / On-device LLMs",
+      "emerging": false,
+      "stage": "RISING",
+      "signal": "BUY",
+      "dailyChangePct": 57,
+      "saturationPct": 4,
+      "devVelocityPct": 59,
+      "hypeVelocityPct": 10,
+      "postingWindowDays": 32,
+      "confidence": "high",
+      "breakdown": {
+        "hackernews": 6,
+        "huggingface": 10,
+        "devto": 4
+      },
+      "news": {
+        "now": 5,
+        "base": 10
+      },
+      "evidence": [
+        {
+          "source": "huggingface",
+          "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "points": 3424
+        },
+        {
+          "source": "huggingface",
+          "title": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+          "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+          "points": 1600
+        },
+        {
+          "source": "huggingface",
+          "title": "openbmb/MiniCPM5-15B-A2.5B",
+          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+          "points": 1300
+        },
+        {
+          "source": "huggingface",
+          "title": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
+          "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
+          "points": 459
+        },
+        {
+          "source": "huggingface",
+          "title": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+          "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+          "points": 458
+        },
+        {
+          "source": "huggingface",
+          "title": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+          "points": 322
+        }
+      ],
+      "price": 5494
+    },
+    {
+      "symbol": "MCP",
+      "label": "Model Context Protocol",
+      "emerging": false,
+      "stage": "RISING",
+      "signal": "BUY",
+      "dailyChangePct": 27,
+      "saturationPct": 4,
+      "devVelocityPct": 29,
+      "hypeVelocityPct": -4,
+      "postingWindowDays": 60,
+      "confidence": "high",
+      "breakdown": {
+        "hackernews": 11,
+        "devto": 10,
+        "youtube": 1
+      },
+      "news": {
+        "now": 3,
+        "base": 15
+      },
+      "evidence": [
+        {
+          "source": "hackernews",
+          "title": "One-shot fifteen minute game creation as an AI benchmark",
+          "url": "https://news.ycombinator.com/item?id=50864361",
+          "points": 36
+        },
+        {
+          "source": "devto",
+          "title": "I Built a Free AI Designer That Puts Giant Type Behind Your Head. It's Open Source and Runs in Claude",
+          "url": "https://dev.to/elliot_brenya/i-built-a-free-ai-designer-that-puts-giant-type-behind-your-head-its-open-source-and-runs-in-4kni",
+          "points": 7
+        },
+        {
+          "source": "hackernews",
+          "title": "Ask HN: What's Going on with ChatGPT MCP, Plugins, Apps, etc.?",
+          "url": "https://news.ycombinator.com/item?id=50869595",
           "points": 5
         },
         {
           "source": "hackernews",
-          "title": "Show HN: OpenBotPolice – Make sure your agents stay aligned",
-          "url": "https://github.com/stoyan-stoyanov/openbotpolice",
-          "points": 4
+          "title": "Anatomy of a (Good) Data MCP",
+          "url": "https://motley.ai/blog-posts/anatomy-of-a-good-data-mcp",
+          "points": 3
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: I built a fake $10M bank and asked AI agents to rob it",
+          "url": "https://play.agentflit.com/",
+          "points": 3
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: A slow SIM game built as an MCP with AI agent as client",
+          "url": "https://eremoterra.com/",
+          "points": 3
+        }
+      ],
+      "price": 4886
+    },
+    {
+      "symbol": "GPT63",
+      "label": "Gpt-6.3",
+      "emerging": true,
+      "stage": "SATURATED",
+      "signal": "SELL",
+      "dailyChangePct": 76,
+      "saturationPct": 82,
+      "devVelocityPct": 55,
+      "hypeVelocityPct": 72,
+      "postingWindowDays": 0,
+      "confidence": "high",
+      "breakdown": {
+        "hackernews": 1,
+        "devto": 2,
+        "producthunt": 1
+      },
+      "news": {
+        "now": 71,
+        "base": 21
+      },
+      "evidence": [
+        {
+          "source": "hackernews",
+          "title": "GPT-6.3 Astra First model to get all of the hardest radiology images right",
+          "url": "https://twitter.com/elietoubiana/status/2131530157823594789",
+          "points": 13
+        },
+        {
+          "source": "devto",
+          "title": "How to Use Codex With GPT-6.3 Astra: 4 Prompts to Copy",
+          "url": "https://dev.to/vyshspace/how-to-use-codex-with-gpt-63-astra-4-prompts-to-copy-3509",
+          "points": 0
+        },
+        {
+          "source": "devto",
+          "title": "GPT-6.3 Astra vs Gemini 4 Carbon vs Claude Mythos 5: Comparing Late-2026 Frontier AI Models for Engineering Teams",
+          "url": "https://dev.to/overclock_now/gpt-63-astra-vs-gemini-4-carbon-vs-claude-mythos-5-comparing-late-2026-frontier-ai-models-for-5akk",
+          "points": 0
+        },
+        {
+          "source": "producthunt",
+          "title": "GPT-6.3 Astra",
+          "url": "https://www.producthunt.com/products/openai",
+          "points": 0
+        }
+      ],
+      "price": 4609
+    },
+    {
+      "symbol": "GPT63ASTRA",
+      "label": "Gpt-6.3 Astra",
+      "emerging": true,
+      "stage": "SATURATED",
+      "signal": "SELL",
+      "dailyChangePct": 72,
+      "saturationPct": 82,
+      "devVelocityPct": 55,
+      "hypeVelocityPct": 68,
+      "postingWindowDays": 0,
+      "confidence": "high",
+      "breakdown": {
+        "hackernews": 1,
+        "devto": 2,
+        "producthunt": 1
+      },
+      "news": {
+        "now": 71,
+        "base": 29
+      },
+      "evidence": [
+        {
+          "source": "hackernews",
+          "title": "GPT-6.3 Astra First model to get all of the hardest radiology images right",
+          "url": "https://twitter.com/elietoubiana/status/2131530157823594789",
+          "points": 13
+        },
+        {
+          "source": "devto",
+          "title": "How to Use Codex With GPT-6.3 Astra: 4 Prompts to Copy",
+          "url": "https://dev.to/vyshspace/how-to-use-codex-with-gpt-63-astra-4-prompts-to-copy-3509",
+          "points": 0
+        },
+        {
+          "source": "devto",
+          "title": "GPT-6.3 Astra vs Gemini 4 Carbon vs Claude Mythos 5: Comparing Late-2026 Frontier AI Models for Engineering Teams",
+          "url": "https://dev.to/overclock_now/gpt-63-astra-vs-gemini-4-carbon-vs-claude-mythos-5-comparing-late-2026-frontier-ai-models-for-5akk",
+          "points": 0
+        },
+        {
+          "source": "producthunt",
+          "title": "GPT-6.3 Astra",
+          "url": "https://www.producthunt.com/products/openai",
+          "points": 0
+        }
+      ],
+      "price": 4609
+    },
+    {
+      "symbol": "SAFETY",
+      "label": "AI Safety / Alignment",
+      "emerging": false,
+      "stage": "RISING",
+      "signal": "BUY",
+      "dailyChangePct": 2,
+      "saturationPct": 43,
+      "devVelocityPct": -17,
+      "hypeVelocityPct": 42,
+      "postingWindowDays": 5,
+      "confidence": "high",
+      "breakdown": {
+        "hackernews": 3,
+        "huggingface": 3,
+        "devto": 3
+      },
+      "news": {
+        "now": 37,
+        "base": 39
+      },
+      "evidence": [
+        {
+          "source": "huggingface",
+          "title": "CohereLabs/cohere-transcribe-2.0",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+          "points": 943
+        },
+        {
+          "source": "huggingface",
+          "title": "CohereLabs/cohere-transcribe-2.0-nano",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+          "points": 510
+        },
+        {
+          "source": "huggingface",
+          "title": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+          "url": "https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+          "points": 500
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: Private email drafting aid that runs a language model in your browser",
+          "url": "https://www.noneuclidianspace.com/posts/introducing-draftflow/",
+          "points": 2
+        },
+        {
+          "source": "hackernews",
+          "title": "Claude users' biggest request is AI safety",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "points": 1
+        },
+        {
+          "source": "hackernews",
+          "title": "An assessment of MiniMax M4's safety and alignment",
+          "url": "https://www.vals.ai/blogs/minimax-m4-safety-and-alignment",
+          "points": 1
+        }
+      ],
+      "price": 4561
+    },
+    {
+      "symbol": "CODINGAGENTS",
+      "label": "Coding Agents",
+      "emerging": true,
+      "stage": "RISING",
+      "signal": "BUY",
+      "dailyChangePct": 60,
+      "saturationPct": 10,
+      "devVelocityPct": 83,
+      "hypeVelocityPct": -18,
+      "postingWindowDays": 58,
+      "confidence": "high",
+      "breakdown": {
+        "hackernews": 11,
+        "devto": 1
+      },
+      "news": {
+        "now": 7,
+        "base": 45
+      },
+      "evidence": [
+        {
+          "source": "hackernews",
+          "title": "Coding agents are still shipping your secrets: VS Code Marketplace",
+          "url": "https://www.legitsecurity.com/blog/your-coding-agents-are-still-shipping-your-secrets-the-state-of-the-vs-code-marketplace",
+          "points": 3
+        },
+        {
+          "source": "hackernews",
+          "title": "Hops: Memory for coding agents, built from the transcripts they write",
+          "url": "https://frontier.every.to/experiments/hops-memory-for-coding-agents-built-from-the-transcripts-they-already-write",
+          "points": 3
         },
         {
           "source": "hackernews",
@@ -513,233 +842,70 @@
         },
         {
           "source": "hackernews",
-          "title": "Proneia, a coding agent that only asks the model when it's wrong",
-          "url": "https://github.com/Inas1234/proneia",
-          "points": 3
+          "title": "Codex skill for Claude Code: how to use both AI coding agents together",
+          "url": "https://properpath.ai/resources/codex-skill-for-claude-code",
+          "points": 2
         },
         {
           "source": "hackernews",
-          "title": "Ask HN: Has anyone here ever configured MCP or agents for Microsoft Copilot?",
-          "url": "https://news.ycombinator.com/item?id=50852169",
-          "points": 3
-        }
-      ],
-      "price": 6047
-    },
-    {
-      "symbol": "SAFETY",
-      "label": "AI Safety / Alignment",
-      "emerging": false,
-      "stage": "PEAKING",
-      "signal": "HOLD",
-      "dailyChangePct": 11,
-      "saturationPct": 54,
-      "devVelocityPct": -18,
-      "hypeVelocityPct": 56,
-      "postingWindowDays": 2,
-      "confidence": "high",
-      "breakdown": {
-        "hackernews": 4,
-        "huggingface": 3
-      },
-      "news": {
-        "now": 52,
-        "base": 35
-      },
-      "evidence": [
-        {
-          "source": "huggingface",
-          "title": "CohereLabs/cohere-transcribe-2.0",
-          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-          "points": 904
-        },
-        {
-          "source": "huggingface",
-          "title": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
-          "url": "https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
-          "points": 487
-        },
-        {
-          "source": "huggingface",
-          "title": "CohereLabs/cohere-transcribe-2.0-nano",
-          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
-          "points": 478
+          "title": "Show HN: OpenBAO vault with DPoP for coding agents",
+          "url": "https://vibealloy.app",
+          "points": 2
         },
         {
           "source": "hackernews",
-          "title": "Pretraining data can play a large role in misalignment",
-          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-          "points": 251
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: OpenBotPolice – Make sure your agents stay aligned",
-          "url": "https://github.com/stoyan-stoyanov/openbotpolice",
-          "points": 4
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: Private email drafting aid that runs a language model in your browser",
-          "url": "https://www.noneuclidianspace.com/posts/introducing-draftflow/",
-          "points": 1
-        }
-      ],
-      "price": 5243
-    },
-    {
-      "symbol": "LOCALLLM",
-      "label": "Local / On-device LLMs",
-      "emerging": false,
-      "stage": "RISING",
-      "signal": "BUY",
-      "dailyChangePct": 44,
-      "saturationPct": 1,
-      "devVelocityPct": 46,
-      "hypeVelocityPct": -9,
-      "postingWindowDays": 60,
-      "confidence": "high",
-      "breakdown": {
-        "hackernews": 3,
-        "huggingface": 7,
-        "devto": 6
-      },
-      "news": {
-        "now": 1,
-        "base": 9
-      },
-      "evidence": [
-        {
-          "source": "huggingface",
-          "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-          "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-          "points": 3225
-        },
-        {
-          "source": "huggingface",
-          "title": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-          "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-          "points": 1548
-        },
-        {
-          "source": "huggingface",
-          "title": "openbmb/MiniCPM5-15B-A2.5B",
-          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-          "points": 1288
-        },
-        {
-          "source": "huggingface",
-          "title": "dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
-          "url": "https://huggingface.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
-          "points": 523
-        },
-        {
-          "source": "huggingface",
-          "title": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
-          "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
-          "points": 430
-        },
-        {
-          "source": "huggingface",
-          "title": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
-          "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
-          "points": 430
-        }
-      ],
-      "price": 5030
-    },
-    {
-      "symbol": "MCP",
-      "label": "Model Context Protocol",
-      "emerging": false,
-      "stage": "RISING",
-      "signal": "BUY",
-      "dailyChangePct": 16,
-      "saturationPct": 8,
-      "devVelocityPct": 14,
-      "hypeVelocityPct": 21,
-      "postingWindowDays": 19,
-      "confidence": "high",
-      "breakdown": {
-        "hackernews": 12,
-        "devto": 3
-      },
-      "news": {
-        "now": 7,
-        "base": 8
-      },
-      "evidence": [
-        {
-          "source": "hackernews",
-          "title": "One-shot fifteen minute game creation as an AI benchmark",
-          "url": "https://news.ycombinator.com/item?id=50864361",
-          "points": 33
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: I rebuilt Haraka, my programmable mail server, as a full mail suite",
-          "url": "https://harakamail.com",
-          "points": 17
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: Pandra – Declarative, portable, and reproducible AI agents",
-          "url": "https://github.com/pandra-io/pandra/",
-          "points": 5
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: Sacho – Automatic Musical Recording and Notation",
-          "url": "https://www.sachoapp.com/",
-          "points": 4
-        },
-        {
-          "source": "hackernews",
-          "title": "Ask HN: Has anyone here ever configured MCP or agents for Microsoft Copilot?",
-          "url": "https://news.ycombinator.com/item?id=50852169",
-          "points": 3
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: Kirja – Immutable SQLite Bookkeeping in Rust with Typst and Local MCP",
-          "url": "https://github.com/codemasteroy/kirja",
+          "title": "Show HN: ClangNotch – macOS notch monitor and security guard for coding agents",
+          "url": "https://github.com/Clang-error/clangnotch",
           "points": 2
         }
       ],
-      "price": 4898
+      "price": 4175
     },
     {
       "symbol": "GEMINI",
       "label": "Gemini",
       "emerging": false,
-      "stage": "PEAKING",
-      "signal": "HOLD",
-      "dailyChangePct": 15,
-      "saturationPct": 48,
-      "devVelocityPct": 0,
-      "hypeVelocityPct": 34,
-      "postingWindowDays": 5,
+      "stage": "COOLING",
+      "signal": "SELL",
+      "dailyChangePct": -4,
+      "saturationPct": 40,
+      "devVelocityPct": -14,
+      "hypeVelocityPct": 17,
+      "postingWindowDays": 11,
       "confidence": "high",
       "breakdown": {
         "hackernews": 3,
-        "github": 1,
-        "devto": 5,
-        "youtube": 3
+        "github": 2,
+        "devto": 2,
+        "youtube": 2
       },
       "news": {
-        "now": 38,
-        "base": 57
+        "now": 26,
+        "base": 61
       },
       "evidence": [
         {
           "source": "github",
-          "title": "Carm1ne6/jailbreak-every-ai",
-          "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
-          "points": 69
+          "title": "zhenbai123/GPT-code-video-skills",
+          "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+          "points": 423
+        },
+        {
+          "source": "github",
+          "title": "xsser/agx",
+          "url": "https://github.com/xsser/agx",
+          "points": 292
         },
         {
           "source": "hackernews",
-          "title": "Show HN: Llmutils – Unix Coreutils for LLMs in Rust",
-          "url": "https://github.com/Fohlen/llmutils",
+          "title": "Show HN: OpenBAO vault with DPoP for coding agents",
+          "url": "https://vibealloy.app",
+          "points": 2
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: Pointy – Point at anything on your Mac and ask your GPT or Claude",
+          "url": "https://trypointy.online",
           "points": 1
         },
         {
@@ -749,58 +915,428 @@
           "points": 1
         },
         {
-          "source": "hackernews",
-          "title": "Gemini 4 Neon: Agents on Rails benchmark",
-          "url": "https://twitter.com/rails/status/2131370352806609022",
-          "points": 1
-        },
-        {
           "source": "devto",
-          "title": "MediQuery: a bilingual medical chatbot using RAG, FastAPI, and Gemini.",
-          "url": "https://dev.to/nourelhoda3202/mediquery-a-bilingual-medical-chatbot-using-rag-fastapi-and-gemini-5437",
-          "points": 1
-        },
-        {
-          "source": "devto",
-          "title": "n8n + Gemini + Label Studio: AI Pre-Annotation, Human Review and Active Learning",
-          "url": "https://dev.to/goodgentleman918_1f17b099/n8n-gemini-label-studio-ai-pre-annotation-human-review-and-active-learning-2dpa",
+          "title": "Valid JSON, Wrong Answer: Gemini Structured Output and Function Calling, Measured",
+          "url": "https://dev.to/danielsamfdo/valid-json-wrong-answer-gemini-structured-output-and-function-calling-measured-2k79",
           "points": 0
         }
       ],
-      "price": 4841
+      "price": 4076
+    },
+    {
+      "symbol": "FINETUNE",
+      "label": "Fine-tuning / LoRA",
+      "emerging": false,
+      "stage": "COOLING",
+      "signal": "SELL",
+      "dailyChangePct": -23,
+      "saturationPct": 2,
+      "devVelocityPct": -22,
+      "hypeVelocityPct": -8,
+      "postingWindowDays": 60,
+      "confidence": "medium",
+      "breakdown": {
+        "hackernews": 4,
+        "huggingface": 3,
+        "devto": 4
+      },
+      "news": {
+        "now": 1,
+        "base": 8
+      },
+      "evidence": [
+        {
+          "source": "huggingface",
+          "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+          "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+          "points": 1092
+        },
+        {
+          "source": "huggingface",
+          "title": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+          "url": "https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+          "points": 500
+        },
+        {
+          "source": "huggingface",
+          "title": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+          "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+          "points": 458
+        },
+        {
+          "source": "devto",
+          "title": "Building a DSL-Powered API Testing Engine with Node.js: Six Months of Exploration",
+          "url": "https://dev.to/nishikantaray/building-a-dsl-powered-api-testing-engine-with-nodejs-six-months-of-exploration-2lej",
+          "points": 11
+        },
+        {
+          "source": "hackernews",
+          "title": "Comparison of Fine-Tuning Methods for LLMs in Clinical Medicine by SFT and DPO",
+          "url": "https://www.jmir.org/2025/1/e76048",
+          "points": 4
+        },
+        {
+          "source": "hackernews",
+          "title": "LLM Customization and Fine-Tuning",
+          "url": "https://www.manning.com/books/llm-customization-and-fine-tuning",
+          "points": 3
+        }
+      ],
+      "price": 3770
+    },
+    {
+      "symbol": "MULTIAGENT",
+      "label": "Multi-Agent Systems",
+      "emerging": false,
+      "stage": "RISING",
+      "signal": "BUY",
+      "dailyChangePct": 18,
+      "saturationPct": 4,
+      "devVelocityPct": 23,
+      "hypeVelocityPct": -16,
+      "postingWindowDays": 60,
+      "confidence": "medium",
+      "breakdown": {
+        "hackernews": 3,
+        "github": 2,
+        "devto": 2,
+        "youtube": 1
+      },
+      "news": {
+        "now": 1,
+        "base": 16
+      },
+      "evidence": [
+        {
+          "source": "github",
+          "title": "51bodila/awesome-chatgpt-trading",
+          "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+          "points": 982
+        },
+        {
+          "source": "github",
+          "title": "Exploit-Garbage/Plumb",
+          "url": "https://github.com/Exploit-Garbage/Plumb",
+          "points": 338
+        },
+        {
+          "source": "hackernews",
+          "title": "The political economy of multi-agent governance",
+          "url": "https://www.anthropic.com/research/multi-agent-governance",
+          "points": 3
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: Plug – a coordination primitive for AI that adapts to you",
+          "url": "https://github.com/nikhilshinday/plug",
+          "points": 1
+        },
+        {
+          "source": "hackernews",
+          "title": "AutoResearch at Production Scale: Failure Modes and a Multi-Agent Framework",
+          "url": "https://arxiv.org/abs/2609.30541",
+          "points": 1
+        },
+        {
+          "source": "devto",
+          "title": "LangGraph vs CrewAI vs AutoGen: which agent framework to learn in 2026",
+          "url": "https://dev.to/agenticainotes/langgraph-vs-crewai-vs-autogen-which-agent-framework-to-learn-in-2026-5f79",
+          "points": 0
+        }
+      ],
+      "price": 3227
+    },
+    {
+      "symbol": "DEEPSEEK",
+      "label": "DeepSeek",
+      "emerging": false,
+      "stage": "RISING",
+      "signal": "BUY",
+      "dailyChangePct": 23,
+      "saturationPct": 8,
+      "devVelocityPct": 48,
+      "hypeVelocityPct": -33,
+      "postingWindowDays": 60,
+      "confidence": "medium",
+      "breakdown": {
+        "hackernews": 2,
+        "huggingface": 3
+      },
+      "news": {
+        "now": 3,
+        "base": 44
+      },
+      "evidence": [
+        {
+          "source": "huggingface",
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "points": 5893
+        },
+        {
+          "source": "huggingface",
+          "title": "baidu/Unlimited-SVG",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "points": 3231
+        },
+        {
+          "source": "huggingface",
+          "title": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+          "url": "https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+          "points": 426
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: Kado–A free, ad-supported LLM API for consumer app developers",
+          "url": "https://kado.so",
+          "points": 4
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: I built a fake $10M bank and asked AI agents to rob it",
+          "url": "https://play.agentflit.com/",
+          "points": 3
+        }
+      ],
+      "price": 2958
+    },
+    {
+      "symbol": "RAG",
+      "label": "Retrieval-Augmented Gen",
+      "emerging": false,
+      "stage": "RISING",
+      "signal": "BUY",
+      "dailyChangePct": 10,
+      "saturationPct": 1,
+      "devVelocityPct": 10,
+      "hypeVelocityPct": 2,
+      "postingWindowDays": 58,
+      "confidence": "medium",
+      "breakdown": {
+        "devto": 10,
+        "youtube": 1
+      },
+      "news": {
+        "now": 0,
+        "base": 1
+      },
+      "evidence": [
+        {
+          "source": "devto",
+          "title": "Day 41/90 — RAG Evaluation: Beyond a Single Score",
+          "url": "https://dev.to/rimsha_kanwal/day-4190-rag-evaluation-beyond-a-single-score-d1h",
+          "points": 2
+        },
+        {
+          "source": "devto",
+          "title": "RAG vs agents: when you need an agent (and when RAG is enough)",
+          "url": "https://dev.to/agenticainotes/rag-vs-agents-when-you-need-an-agent-and-when-rag-is-enough-4ak5",
+          "points": 1
+        },
+        {
+          "source": "devto",
+          "title": "Local RAG for Indonesian documents on a 4B model: what worked and what didn't",
+          "url": "https://dev.to/hasanromadon/local-rag-for-indonesian-documents-on-a-4b-model-what-worked-and-what-didnt-4j3f",
+          "points": 1
+        },
+        {
+          "source": "devto",
+          "title": "I Live-Benchmarked Firecrawl v2, Tavily, Jina Reader & ScrapingBee for RAG — 4x Token Bloat Gaps & Hard WAF Reality",
+          "url": "https://dev.to/sophia_campbell_db6cdfe7e/i-live-benchmarked-firecrawl-v2-tavily-jina-reader-scrapingbee-for-rag-4x-token-bloat-gaps--38pc",
+          "points": 0
+        },
+        {
+          "source": "devto",
+          "title": "Check what your PDF parser kept before you tune RAG search",
+          "url": "https://dev.to/conorbronsdon/check-what-your-pdf-parser-kept-before-you-tune-rag-search-2fk4",
+          "points": 0
+        },
+        {
+          "source": "devto",
+          "title": "How RAG systems work: trace a wrong price back to its source",
+          "url": "https://dev.to/matintellect/how-rag-systems-work-trace-a-wrong-price-back-to-its-source-3h4j",
+          "points": 0
+        }
+      ],
+      "price": 2877
+    },
+    {
+      "symbol": "MULTIMODAL",
+      "label": "Multimodal / VLM",
+      "emerging": false,
+      "stage": "COOLING",
+      "signal": "SELL",
+      "dailyChangePct": -38,
+      "saturationPct": 3,
+      "devVelocityPct": -38,
+      "hypeVelocityPct": -12,
+      "postingWindowDays": 60,
+      "confidence": "medium",
+      "breakdown": {
+        "huggingface": 4,
+        "devto": 1
+      },
+      "news": {
+        "now": 1,
+        "base": 11
+      },
+      "evidence": [
+        {
+          "source": "huggingface",
+          "title": "MiniMaxAI/MiniMax-H3",
+          "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
+          "points": 7222
+        },
+        {
+          "source": "huggingface",
+          "title": "baidu/Unlimited-SVG",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "points": 3231
+        },
+        {
+          "source": "huggingface",
+          "title": "LumineResearch/Lumine2",
+          "url": "https://huggingface.co/LumineResearch/Lumine2",
+          "points": 899
+        },
+        {
+          "source": "huggingface",
+          "title": "Cloudflare/clef-2",
+          "url": "https://huggingface.co/Cloudflare/clef-2",
+          "points": 198
+        },
+        {
+          "source": "devto",
+          "title": "Scaling Multimodal Vector Lakehouses: From Parquet to LanceDB on S3",
+          "url": "https://dev.to/techjunky94/scaling-multimodal-vector-lakehouses-from-parquet-to-lancedb-on-s3-4mc3",
+          "points": 1
+        }
+      ],
+      "price": 2851
+    },
+    {
+      "symbol": "GPT",
+      "label": "GPT / OpenAI",
+      "emerging": false,
+      "stage": "RISING",
+      "signal": "BUY",
+      "dailyChangePct": 7,
+      "saturationPct": 5,
+      "devVelocityPct": 5,
+      "hypeVelocityPct": 10,
+      "postingWindowDays": 31,
+      "confidence": "medium",
+      "breakdown": {
+        "hackernews": 2,
+        "github": 1,
+        "devto": 3,
+        "youtube": 3
+      },
+      "news": {
+        "now": 0,
+        "base": 0
+      },
+      "evidence": [
+        {
+          "source": "github",
+          "title": "51bodila/awesome-chatgpt-trading",
+          "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+          "points": 982
+        },
+        {
+          "source": "hackernews",
+          "title": "Ask HN: What's Going on with ChatGPT MCP, Plugins, Apps, etc.?",
+          "url": "https://news.ycombinator.com/item?id=50869595",
+          "points": 5
+        },
+        {
+          "source": "devto",
+          "title": "✍️ A Quantum Circuit Is Just a Sentence: Training NanoGPT & LLaMA to Write Circuits",
+          "url": "https://dev.to/mrzaizai2k/a-quantum-circuit-is-just-a-sentence-training-nanogpt-llama-to-write-circuits-16a",
+          "points": 5
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: Private email drafting aid that runs a language model in your browser",
+          "url": "https://www.noneuclidianspace.com/posts/introducing-draftflow/",
+          "points": 2
+        },
+        {
+          "source": "devto",
+          "title": "He Came to Fix His Computer.︌ ChatGPT Told Him to Call an Ambulance",
+          "url": "https://dev.to/alirezaai/he-came-to-fix-his-computer-chatgpt-told-him-to-call-an-ambulance-2gm2",
+          "points": 1
+        },
+        {
+          "source": "devto",
+          "title": "The 8.46x Arabic JSON Token Tax Trap (and Why Classic Alef Normalization Hurts GPT-4o)",
+          "url": "https://dev.to/ibrahim_elghazaly_ai/the-846x-arabic-json-token-tax-trap-and-why-classic-alef-normalization-hurts-gpt-4o-gc5",
+          "points": 0
+        }
+      ],
+      "price": 2776
+    },
+    {
+      "symbol": "ROBOTICS",
+      "label": "Robotics / Embodied AI",
+      "emerging": false,
+      "stage": "COOLING",
+      "signal": "SELL",
+      "dailyChangePct": -5,
+      "saturationPct": 65,
+      "devVelocityPct": -20,
+      "hypeVelocityPct": 9,
+      "postingWindowDays": 1,
+      "confidence": "high",
+      "breakdown": {
+        "huggingface": 1,
+        "devto": 1
+      },
+      "news": {
+        "now": 20,
+        "base": 54
+      },
+      "evidence": [
+        {
+          "source": "huggingface",
+          "title": "SteelmanLabs/Dexter-1-0.8B",
+          "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+          "points": 235
+        },
+        {
+          "source": "devto",
+          "title": "How I Built Manzil: An Affordable Voice-Driven Smart Wheelchair (3 INSPIRE MANAK)",
+          "url": "https://dev.to/kshitij1314/how-i-built-manzil-an-affordable-voice-driven-smart-wheelchair-3x-inspire-manak-2i8e",
+          "points": 0
+        }
+      ],
+      "price": 2734
     },
     {
       "symbol": "OPENWEIGHTS",
       "label": "Open-Weight Models",
       "emerging": false,
-      "stage": "RISING",
-      "signal": "BUY",
-      "dailyChangePct": 10,
-      "saturationPct": 20,
-      "devVelocityPct": 12,
-      "hypeVelocityPct": 0,
-      "postingWindowDays": 48,
-      "confidence": "high",
+      "stage": "COOLING",
+      "signal": "SELL",
+      "dailyChangePct": -25,
+      "saturationPct": 24,
+      "devVelocityPct": -23,
+      "hypeVelocityPct": -20,
+      "postingWindowDays": 44,
+      "confidence": "medium",
       "breakdown": {
-        "hackernews": 9,
-        "devto": 2
+        "hackernews": 4
       },
       "news": {
-        "now": 14,
-        "base": 49
+        "now": 7,
+        "base": 48
       },
       "evidence": [
         {
           "source": "hackernews",
-          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "points": 2070
-        },
-        {
-          "source": "hackernews",
-          "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-          "points": 966
+          "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+          "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+          "points": 180
         },
         {
           "source": "hackernews",
@@ -816,459 +1352,95 @@
         },
         {
           "source": "hackernews",
-          "title": "Show HN: Sublock: Concept-Pair Activation Steering for Deception Reduction in AI",
-          "url": "https://github.com/ramongougis/sublock",
-          "points": 2
-        },
-        {
-          "source": "hackernews",
-          "title": "Bipartisan bill for putting KYC for open-weights models",
-          "url": "https://twitter.com/Conner_Brown/status/2130777672460505514",
-          "points": 2
+          "title": "Local Open-Weight Drift on Repos",
+          "url": "https://matlock.dutchp2p.com/en/notes/local-llm-guardrails",
+          "points": 1
         }
       ],
-      "price": 4503
+      "price": 2674
     },
     {
-      "symbol": "FINETUNE",
-      "label": "Fine-tuning / LoRA",
+      "symbol": "GROK",
+      "label": "Grok / xAI",
       "emerging": false,
-      "stage": "COOLING",
-      "signal": "SELL",
-      "dailyChangePct": -13,
-      "saturationPct": 4,
-      "devVelocityPct": -14,
-      "hypeVelocityPct": 9,
-      "postingWindowDays": 34,
-      "confidence": "high",
-      "breakdown": {
-        "hackernews": 7,
-        "huggingface": 3,
-        "devto": 2
-      },
-      "news": {
-        "now": 3,
-        "base": 5
-      },
-      "evidence": [
-        {
-          "source": "huggingface",
-          "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-          "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-          "points": 977
-        },
-        {
-          "source": "huggingface",
-          "title": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
-          "url": "https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
-          "points": 487
-        },
-        {
-          "source": "huggingface",
-          "title": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
-          "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
-          "points": 430
-        },
-        {
-          "source": "hackernews",
-          "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "url": "https://arxiv.org/abs/2509.24372",
-          "points": 222
-        },
-        {
-          "source": "hackernews",
-          "title": "Comparison of Fine-Tuning Methods for LLMs in Clinical Medicine by SFT and DPO",
-          "url": "https://www.jmir.org/2025/1/e76048",
-          "points": 3
-        },
-        {
-          "source": "hackernews",
-          "title": "Exploration of LLMs, EEG and behavioral data to support attention and sleep",
-          "url": "https://arxiv.org/abs/2408.07822",
-          "points": 2
-        }
-      ],
-      "price": 4489
-    },
-    {
-      "symbol": "CODINGAGENTS",
-      "label": "Coding Agents",
-      "emerging": true,
-      "stage": "RISING",
-      "signal": "BUY",
-      "dailyChangePct": 59,
-      "saturationPct": 28,
-      "devVelocityPct": 79,
-      "hypeVelocityPct": 14,
-      "postingWindowDays": 16,
-      "confidence": "high",
-      "breakdown": {
-        "hackernews": 7,
-        "devto": 3
-      },
-      "news": {
-        "now": 19,
-        "base": 44
-      },
-      "evidence": [
-        {
-          "source": "hackernews",
-          "title": "Show HN: Agent Instincts – judgment reflexes for AI coding agents",
-          "url": "https://github.com/Nom-nom-hub/agent-instincts",
-          "points": 3
-        },
-        {
-          "source": "hackernews",
-          "title": "Building a Game Engine with Coding Agents [video]",
-          "url": "https://twitter.com/eigenbom/status/2131502044016148551",
-          "points": 2
-        },
-        {
-          "source": "hackernews",
-          "title": "Roast: Rust code intelligence engine for AI coding agents",
-          "url": "https://github.com/helsingin/roast",
-          "points": 1
-        },
-        {
-          "source": "hackernews",
-          "title": "Engineering a Minimalist LLM Trainer with Coding Agents",
-          "url": "https://le.qun.ch/en/blog/2026/12/10/lotus-2611-agentsys/",
-          "points": 1
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: Memnos – shared Postgres memory and message bus for coding agents",
-          "url": "https://github.com/thameema/memnos",
-          "points": 1
-        },
-        {
-          "source": "hackernews",
-          "title": "Chargehand – Full-lifecycle C# orchestrator for coding agents (Q&A, PRs, sweeps)",
-          "url": "https://hrabovskyi.online/projects/chargehand/",
-          "points": 1
-        }
-      ],
-      "price": 4414
-    },
-    {
-      "symbol": "DEEPSEEK",
-      "label": "DeepSeek",
-      "emerging": false,
-      "stage": "RISING",
-      "signal": "BUY",
-      "dailyChangePct": 35,
-      "saturationPct": 37,
-      "devVelocityPct": 45,
-      "hypeVelocityPct": 13,
-      "postingWindowDays": 14,
+      "stage": "PEAKING",
+      "signal": "HOLD",
+      "dailyChangePct": 11,
+      "saturationPct": 45,
+      "devVelocityPct": 29,
+      "hypeVelocityPct": -7,
+      "postingWindowDays": 23,
       "confidence": "high",
       "breakdown": {
         "hackernews": 2,
+        "devto": 1
+      },
+      "news": {
+        "now": 12,
+        "base": 52
+      },
+      "evidence": [
+        {
+          "source": "hackernews",
+          "title": "Show HN: Owl my fork of Proton's Lumo Code",
+          "url": "https://github.com/NemesisHubris/owl",
+          "points": 4
+        },
+        {
+          "source": "hackernews",
+          "title": "Show HN: OpenBAO vault with DPoP for coding agents",
+          "url": "https://vibealloy.app",
+          "points": 2
+        },
+        {
+          "source": "devto",
+          "title": "AI Model Pricing & Usage-Limit Changelog (Oct–Dec 2026): Every Verified Change Across OpenAI, Anthropic, Google, Mistral, and xAI",
+          "url": "https://dev.to/aibriefingnews/ai-model-pricing-usage-limit-changelog-oct-dec-2026-every-verified-change-across-openai-5179",
+          "points": 0
+        }
+      ],
+      "price": 2545
+    },
+    {
+      "symbol": "IMAGEGEN",
+      "label": "AI Image Generation",
+      "emerging": false,
+      "stage": "RISING",
+      "signal": "BUY",
+      "dailyChangePct": 20,
+      "saturationPct": 4,
+      "devVelocityPct": 38,
+      "hypeVelocityPct": -28,
+      "postingWindowDays": 60,
+      "confidence": "low",
+      "breakdown": {
         "huggingface": 3
       },
       "news": {
-        "now": 19,
-        "base": 46
-      },
-      "evidence": [
-        {
-          "source": "huggingface",
-          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-          "points": 5840
-        },
-        {
-          "source": "huggingface",
-          "title": "baidu/Unlimited-SVG",
-          "url": "https://huggingface.co/baidu/Unlimited-SVG",
-          "points": 3189
-        },
-        {
-          "source": "huggingface",
-          "title": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
-          "url": "https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
-          "points": 389
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: Kado–A free, ad-supported LLM API for consumer app developers",
-          "url": "https://kado.so",
-          "points": 4
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: OpenBotPolice – Make sure your agents stay aligned",
-          "url": "https://github.com/stoyan-stoyanov/openbotpolice",
-          "points": 4
-        }
-      ],
-      "price": 3856
-    },
-    {
-      "symbol": "GPT",
-      "label": "GPT / OpenAI",
-      "emerging": false,
-      "stage": "RISING",
-      "signal": "BUY",
-      "dailyChangePct": 25,
-      "saturationPct": 1,
-      "devVelocityPct": 25,
-      "hypeVelocityPct": 2,
-      "postingWindowDays": 58,
-      "confidence": "medium",
-      "breakdown": {
-        "hackernews": 5,
-        "github": 2,
-        "devto": 1,
-        "youtube": 1
-      },
-      "news": {
-        "now": 0,
-        "base": 1
-      },
-      "evidence": [
-        {
-          "source": "github",
-          "title": "51bodila/awesome-chatgpt-trading",
-          "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-          "points": 809
-        },
-        {
-          "source": "github",
-          "title": "Carm1ne6/jailbreak-every-ai",
-          "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
-          "points": 69
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
-          "url": "https://lasergrid.app/?from=rd-hn2",
-          "points": 4
-        },
-        {
-          "source": "hackernews",
-          "title": "A ChatGPT-style interface for your own LLM: Open WebUI and Flama",
-          "url": "https://flama.dev/blog/using_open_webui_with_flama/",
-          "points": 2
-        },
-        {
-          "source": "hackernews",
-          "title": "Ask HN: What's Going on with ChatGPT MCP, Plugins, Apps, etc.?",
-          "url": "https://news.ycombinator.com/item?id=50869595",
-          "points": 1
-        },
-        {
-          "source": "hackernews",
-          "title": "Unfinished sci-fi stories with GPT-3 (Pre-ChatGPT)",
-          "url": "https://www.artfish.ai/p/unfinished-sci-fi-stories-with-gpt-3",
-          "points": 1
-        }
-      ],
-      "price": 3766
-    },
-    {
-      "symbol": "MULTIMODAL",
-      "label": "Multimodal / VLM",
-      "emerging": false,
-      "stage": "COOLING",
-      "signal": "SELL",
-      "dailyChangePct": -21,
-      "saturationPct": 2,
-      "devVelocityPct": -21,
-      "hypeVelocityPct": -8,
-      "postingWindowDays": 60,
-      "confidence": "medium",
-      "breakdown": {
-        "hackernews": 1,
-        "huggingface": 5,
-        "devto": 2
-      },
-      "news": {
         "now": 1,
-        "base": 8
+        "base": 24
       },
       "evidence": [
         {
           "source": "huggingface",
-          "title": "baidu/Unlimited-SVG",
-          "url": "https://huggingface.co/baidu/Unlimited-SVG",
-          "points": 3189
+          "title": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+          "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+          "points": 1665
         },
         {
           "source": "huggingface",
-          "title": "LumineResearch/Lumine2",
-          "url": "https://huggingface.co/LumineResearch/Lumine2",
-          "points": 882
+          "title": "ideogram-ai/Ideogram-4.6-dev",
+          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+          "points": 986
         },
         {
           "source": "huggingface",
-          "title": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
-          "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
-          "points": 802
-        },
-        {
-          "source": "huggingface",
-          "title": "dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
-          "url": "https://huggingface.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
-          "points": 523
-        },
-        {
-          "source": "huggingface",
-          "title": "Cloudflare/clef-2",
-          "url": "https://huggingface.co/Cloudflare/clef-2",
-          "points": 121
-        },
-        {
-          "source": "hackernews",
-          "title": "How We Built an On-Device Multimodal Decision Model on Gemma",
-          "url": "https://estatedrawer.com/blog/on-device-gemma-decision-model/",
-          "points": 1
+          "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+          "points": 793
         }
       ],
-      "price": 3764
-    },
-    {
-      "symbol": "ROBOTICS",
-      "label": "Robotics / Embodied AI",
-      "emerging": false,
-      "stage": "SATURATED",
-      "signal": "SELL",
-      "dailyChangePct": 17,
-      "saturationPct": 83,
-      "devVelocityPct": -25,
-      "hypeVelocityPct": 39,
-      "postingWindowDays": 0,
-      "confidence": "high",
-      "breakdown": {
-        "huggingface": 1
-      },
-      "news": {
-        "now": 36,
-        "base": 42
-      },
-      "evidence": [
-        {
-          "source": "huggingface",
-          "title": "SteelmanLabs/Dexter-1-0.8B",
-          "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-          "points": 203
-        }
-      ],
-      "price": 3524
-    },
-    {
-      "symbol": "RAG",
-      "label": "Retrieval-Augmented Gen",
-      "emerging": false,
-      "stage": "RISING",
-      "signal": "BUY",
-      "dailyChangePct": 15,
-      "saturationPct": 3,
-      "devVelocityPct": 14,
-      "hypeVelocityPct": 5,
-      "postingWindowDays": 44,
-      "confidence": "medium",
-      "breakdown": {
-        "github": 1,
-        "devto": 8
-      },
-      "news": {
-        "now": 1,
-        "base": 1
-      },
-      "evidence": [
-        {
-          "source": "github",
-          "title": "priyankavergadia/fde-cookbook",
-          "url": "https://github.com/priyankavergadia/fde-cookbook",
-          "points": 65
-        },
-        {
-          "source": "devto",
-          "title": "Vectorless RAG: Can We Build RAG Without a Vector Database?",
-          "url": "https://dev.to/janmejaisingh/vectorless-rag-can-we-build-rag-without-a-vector-database-3m67",
-          "points": 6
-        },
-        {
-          "source": "devto",
-          "title": "JavaDocAssistant: a RAG assistant that answers Java questions from books, with sources and measured quality",
-          "url": "https://dev.to/abdelkhaleq_samili_bcaf90/javadocassistant-a-rag-assistant-that-answers-java-questions-from-books-with-sources-and-measured-3e4",
-          "points": 1
-        },
-        {
-          "source": "devto",
-          "title": "MediQuery: a bilingual medical chatbot using RAG, FastAPI, and Gemini.",
-          "url": "https://dev.to/nourelhoda3202/mediquery-a-bilingual-medical-chatbot-using-rag-fastapi-and-gemini-5437",
-          "points": 1
-        },
-        {
-          "source": "devto",
-          "title": "Securing RAG Pipelines in .NET: Filtering Retrieved Documents with RagGuard",
-          "url": "https://dev.to/gfrails/securing-rag-pipelines-in-net-filtering-retrieved-documents-with-ragguard-3675",
-          "points": 0
-        },
-        {
-          "source": "devto",
-          "title": "Building a Car User Manual Assistant with RAG, Spring Boot, ChromaDB, and Ollama",
-          "url": "https://dev.to/najwa_elmarsi_e491583237/building-a-car-user-manual-assistant-with-rag-spring-boot-chromadb-and-ollama-8ko",
-          "points": 0
-        }
-      ],
-      "price": 3242
-    },
-    {
-      "symbol": "MULTIAGENT",
-      "label": "Multi-Agent Systems",
-      "emerging": false,
-      "stage": "RISING",
-      "signal": "BUY",
-      "dailyChangePct": 12,
-      "saturationPct": 9,
-      "devVelocityPct": 14,
-      "hypeVelocityPct": -4,
-      "postingWindowDays": 59,
-      "confidence": "medium",
-      "breakdown": {
-        "hackernews": 4,
-        "github": 1
-      },
-      "news": {
-        "now": 3,
-        "base": 13
-      },
-      "evidence": [
-        {
-          "source": "github",
-          "title": "51bodila/awesome-chatgpt-trading",
-          "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-          "points": 809
-        },
-        {
-          "source": "hackernews",
-          "title": "The political economy of multi-agent governance",
-          "url": "https://www.anthropic.com/research/multi-agent-governance",
-          "points": 3
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: AntiGravity Unreal Studio– Headless UE5.9 and Blender Bpy Agent Harness",
-          "url": "https://github.com/AGI-CEO/AntiGravity-Game-Dev",
-          "points": 2
-        },
-        {
-          "source": "hackernews",
-          "title": "Pleione: AI playground for comparing AI models with multi-agent mode",
-          "url": "https://getpleione.com/en",
-          "points": 2
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: Plug – a coordination primitive for AI that adapts to you",
-          "url": "https://github.com/nikhilshinday/plug",
-          "points": 1
-        }
-      ],
-      "price": 3132
+      "price": 2357
     },
     {
       "symbol": "CONTEXT",
@@ -1276,15 +1448,15 @@
       "emerging": false,
       "stage": "RISING",
       "signal": "BUY",
-      "dailyChangePct": 29,
-      "saturationPct": 3,
-      "devVelocityPct": 29,
+      "dailyChangePct": 6,
+      "saturationPct": 5,
+      "devVelocityPct": 6,
       "hypeVelocityPct": 3,
-      "postingWindowDays": 51,
+      "postingWindowDays": 49,
       "confidence": "medium",
       "breakdown": {
-        "hackernews": 2,
-        "huggingface": 3
+        "huggingface": 2,
+        "devto": 2
       },
       "news": {
         "now": 1,
@@ -1295,209 +1467,28 @@
           "source": "huggingface",
           "title": "openbmb/MiniCPM5-15B-A2.5B",
           "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-          "points": 1288
+          "points": 1300
         },
         {
           "source": "huggingface",
           "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
           "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-          "points": 977
-        },
-        {
-          "source": "huggingface",
-          "title": "SC117/Qwen4-35B-A3B-abliterated-Strata",
-          "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata",
-          "points": 603
-        },
-        {
-          "source": "hackernews",
-          "title": "LongCodeZip: Compress Long Context for Code Language Models (2025)",
-          "url": "https://arxiv.org/abs/2510.00446",
-          "points": 1
-        },
-        {
-          "source": "hackernews",
-          "title": "YaRN: Efficient Context Window Extension of Large Language Models",
-          "url": "https://arxiv.org/abs/2309.00071",
-          "points": 1
-        }
-      ],
-      "price": 3117
-    },
-    {
-      "symbol": "GROK",
-      "label": "Grok / xAI",
-      "emerging": false,
-      "stage": "PEAKING",
-      "signal": "HOLD",
-      "dailyChangePct": 26,
-      "saturationPct": 63,
-      "devVelocityPct": 34,
-      "hypeVelocityPct": 14,
-      "postingWindowDays": 2,
-      "confidence": "high",
-      "breakdown": {
-        "github": 1,
-        "devto": 1
-      },
-      "news": {
-        "now": 21,
-        "base": 50
-      },
-      "evidence": [
-        {
-          "source": "github",
-          "title": "Carm1ne6/jailbreak-every-ai",
-          "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
-          "points": 69
+          "points": 1092
         },
         {
           "source": "devto",
-          "title": "Why I built an open-source, self-hosted alternative to Grok Bot and Claude Duet in a single Rust binary",
-          "url": "https://dev.to/ale_ukr/why-i-built-an-open-source-self-hosted-alternative-to-grok-bot-and-claude-duet-in-a-single-rust-3h1a",
+          "title": "How to reduce MCP tool token usage in Claude Code (measured: 99,331 387 tokens/turn)",
+          "url": "https://dev.to/mikao_zhao_8253a39fc2a76c/how-to-reduce-mcp-tool-token-usage-in-claude-code-measured-99331-387-tokensturn-2d31",
           "points": 0
-        }
-      ],
-      "price": 3091
-    },
-    {
-      "symbol": "LARGELANGUAG",
-      "label": "Large Language",
-      "emerging": true,
-      "stage": "RISING",
-      "signal": "BUY",
-      "dailyChangePct": 64,
-      "saturationPct": 27,
-      "devVelocityPct": 60,
-      "hypeVelocityPct": 31,
-      "postingWindowDays": 10,
-      "confidence": "medium",
-      "breakdown": {
-        "hackernews": 3,
-        "devto": 1,
-        "youtube": 5
-      },
-      "news": {
-        "now": 5,
-        "base": 3
-      },
-      "evidence": [
-        {
-          "source": "hackernews",
-          "title": "Sparse Reward Subsystem in Large Language Models",
-          "url": "https://arxiv.org/abs/2602.00986",
-          "points": 4
-        },
-        {
-          "source": "hackernews",
-          "title": "NanoQuant: Efficient Sub-1-Bit Quantization of Large Language Models",
-          "url": "https://github.com/SamsungLabs/NanoQuant",
-          "points": 1
-        },
-        {
-          "source": "hackernews",
-          "title": "YaRN: Efficient Context Window Extension of Large Language Models",
-          "url": "https://arxiv.org/abs/2309.00071",
-          "points": 1
         },
         {
           "source": "devto",
-          "title": "Inside a Large Language Model: Tokens, Attention and Transformers Explained",
-          "url": "https://dev.to/rodgerslabs/inside-a-large-language-model-tokens-attention-and-transformers-explained-20c",
+          "title": "What is FlashAttention and does it speed up training and inference?",
+          "url": "https://dev.to/viswaretas_kotra/what-is-flashattention-and-does-it-speed-up-training-and-inference-2i00",
           "points": 0
         }
       ],
-      "price": 2813
-    },
-    {
-      "symbol": "IMAGEGEN",
-      "label": "AI Image Generation",
-      "emerging": false,
-      "stage": "RISING",
-      "signal": "BUY",
-      "dailyChangePct": 12,
-      "saturationPct": 19,
-      "devVelocityPct": 21,
-      "hypeVelocityPct": -9,
-      "postingWindowDays": 49,
-      "confidence": "medium",
-      "breakdown": {
-        "huggingface": 3
-      },
-      "news": {
-        "now": 5,
-        "base": 26
-      },
-      "evidence": [
-        {
-          "source": "huggingface",
-          "title": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-          "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-          "points": 1636
-        },
-        {
-          "source": "huggingface",
-          "title": "ideogram-ai/Ideogram-4.6-dev",
-          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-          "points": 897
-        },
-        {
-          "source": "huggingface",
-          "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-          "points": 710
-        }
-      ],
-      "price": 2771
-    },
-    {
-      "symbol": "COMPUTERUSE",
-      "label": "Computer Use / Browser Agents",
-      "emerging": false,
-      "stage": "RISING",
-      "signal": "BUY",
-      "dailyChangePct": 60,
-      "saturationPct": 16,
-      "devVelocityPct": 62,
-      "hypeVelocityPct": 14,
-      "postingWindowDays": 22,
-      "confidence": "medium",
-      "breakdown": {
-        "hackernews": 2,
-        "huggingface": 1,
-        "devto": 1
-      },
-      "news": {
-        "now": 4,
-        "base": 5
-      },
-      "evidence": [
-        {
-          "source": "huggingface",
-          "title": "SteelmanLabs/Dexter-1-0.8B",
-          "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-          "points": 203
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: Opposable – working computer use for smartphones",
-          "url": "https://getopposable.com",
-          "points": 1
-        },
-        {
-          "source": "hackernews",
-          "title": "A World Model Generator for Enterprise Computer Use",
-          "url": "https://www.sola.ai/articles/world-model-generator",
-          "points": 1
-        },
-        {
-          "source": "devto",
-          "title": "Timon 0.1.16, for developers: background computer use, one-command upgrades, and a debuggable Chrome for agents",
-          "url": "https://dev.to/timon-ai/timon-0116-for-developers-background-computer-use-one-command-upgrades-and-a-debuggable-2o2",
-          "points": 0
-        }
-      ],
-      "price": 2718
+      "price": 2328
     },
     {
       "symbol": "PROMPTENG",
@@ -1505,20 +1496,20 @@
       "emerging": false,
       "stage": "RISING",
       "signal": "BUY",
-      "dailyChangePct": 9,
-      "saturationPct": 8,
-      "devVelocityPct": 7,
-      "hypeVelocityPct": 6,
-      "postingWindowDays": 38,
+      "dailyChangePct": 1,
+      "saturationPct": 2,
+      "devVelocityPct": 3,
+      "hypeVelocityPct": -4,
+      "postingWindowDays": 60,
       "confidence": "medium",
       "breakdown": {
-        "hackernews": 2,
-        "devto": 2,
+        "hackernews": 3,
+        "devto": 1,
         "youtube": 1
       },
       "news": {
-        "now": 1,
-        "base": 2
+        "now": 0,
+        "base": 4
       },
       "evidence": [
         {
@@ -1529,313 +1520,41 @@
         },
         {
           "source": "hackernews",
-          "title": "Ask HN: Can you please share your best prompts and agent-skills?",
-          "url": "https://news.ycombinator.com/item?id=50851493",
-          "points": 2
+          "title": "Show HN: I turned 142 pages of AI vendors' prompting docs into per-model rules",
+          "url": "https://thepromptbuilder.ai/try",
+          "points": 1
         },
         {
-          "source": "devto",
-          "title": "Two lines for your data agent's system prompt, both measured",
-          "url": "https://dev.to/thomasmetz/two-lines-for-your-data-agents-system-prompt-both-measured-1g4m",
+          "source": "hackernews",
+          "title": "I asked Meta's Muse agent for its system prompt, and it sent the file",
+          "url": "https://leoaido.com/muse-system-prompt/en/",
           "points": 1
         },
         {
           "source": "devto",
-          "title": "Comparing LoRA Fine-tuning, Zero-shot and Few-shot Prompting for Tool Calling",
-          "url": "https://dev.to/kerem_bozgan_584641d2d8e0/comparing-lora-fine-tuning-zero-shot-and-few-shot-prompting-for-tool-calling-1gdo",
+          "title": "What Is Fine-Tuning? I Taught a Model 20 Facts, and It Invented the Answers It Did Not Know",
+          "url": "https://dev.to/vladimir_beskorovainyi/what-is-fine-tuning-i-taught-a-model-20-facts-and-it-invented-the-answers-it-did-not-know-a3h",
           "points": 0
         }
       ],
-      "price": 2358
+      "price": 2242
     },
     {
-      "symbol": "MEMORY",
-      "label": "Agent Memory",
+      "symbol": "COMPUTERUSE",
+      "label": "Computer Use / Browser Agents",
       "emerging": false,
       "stage": "EMBRYO",
       "signal": "STRONG_BUY",
-      "dailyChangePct": 34,
-      "saturationPct": 17,
-      "devVelocityPct": 44,
-      "hypeVelocityPct": -4,
-      "postingWindowDays": 51,
-      "confidence": "medium",
-      "breakdown": {
-        "hackernews": 2,
-        "devto": 1
-      },
-      "news": {
-        "now": 3,
-        "base": 13
-      },
-      "evidence": [
-        {
-          "source": "hackernews",
-          "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
-          "url": "https://github.com/A79-ai/ampup-memory",
-          "points": 12
-        },
-        {
-          "source": "devto",
-          "title": "AI Memory: How Can an AI Agent Remember You?",
-          "url": "https://dev.to/janmejaisingh/ai-memory-how-can-an-ai-agent-remember-you-3ffl",
-          "points": 6
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: Memvault – one-file encrypted backups for AI agent memory",
-          "url": "https://github.com/wuru960429-art/memvault",
-          "points": 1
-        }
-      ],
-      "price": 2243
-    },
-    {
-      "symbol": "DISTILL",
-      "label": "Distillation",
-      "emerging": false,
-      "stage": "COOLING",
-      "signal": "SELL",
-      "dailyChangePct": -21,
-      "saturationPct": 7,
-      "devVelocityPct": -17,
-      "hypeVelocityPct": -15,
-      "postingWindowDays": 60,
-      "confidence": "low",
-      "breakdown": {
-        "hackernews": 1,
-        "huggingface": 1
-      },
-      "news": {
-        "now": 1,
-        "base": 13
-      },
-      "evidence": [
-        {
-          "source": "huggingface",
-          "title": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
-          "url": "https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
-          "points": 389
-        },
-        {
-          "source": "hackernews",
-          "title": "Show HN: Private email drafting aid that runs a language model in your browser",
-          "url": "https://www.noneuclidianspace.com/posts/introducing-draftflow/",
-          "points": 1
-        }
-      ],
-      "price": 1995
-    },
-    {
-      "symbol": "MISTRAL",
-      "label": "Mistral",
-      "emerging": false,
-      "stage": "EMBRYO",
-      "signal": "STRONG_BUY",
-      "dailyChangePct": 9,
-      "saturationPct": 25,
-      "devVelocityPct": 28,
-      "hypeVelocityPct": -17,
-      "postingWindowDays": 43,
-      "confidence": "low",
-      "breakdown": {
-        "github": 1
-      },
-      "news": {
-        "now": 3,
-        "base": 24
-      },
-      "evidence": [
-        {
-          "source": "github",
-          "title": "MANMAY01-bug/local-llm-chat-ui",
-          "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
-          "points": 223
-        }
-      ],
-      "price": 1854
-    },
-    {
-      "symbol": "N8N",
-      "label": "AI Workflow Automation",
-      "emerging": false,
-      "stage": "EMBRYO",
-      "signal": "STRONG_BUY",
-      "dailyChangePct": 27,
-      "saturationPct": 43,
-      "devVelocityPct": 17,
-      "hypeVelocityPct": 20,
-      "postingWindowDays": 8,
-      "confidence": "medium",
-      "breakdown": {
-        "devto": 2
-      },
-      "news": {
-        "now": 5,
-        "base": 4
-      },
-      "evidence": [
-        {
-          "source": "devto",
-          "title": "I wrote 16 trapped pages for an AI agent. My own checker caught none of the first 8.",
-          "url": "https://dev.to/agent-cop/i-wrote-16-trapped-pages-for-an-ai-agent-my-own-checker-caught-none-of-the-first-8-1jnc",
-          "points": 1
-        },
-        {
-          "source": "devto",
-          "title": "n8n + Gemini + Label Studio: AI Pre-Annotation, Human Review and Active Learning",
-          "url": "https://dev.to/goodgentleman918_1f17b099/n8n-gemini-label-studio-ai-pre-annotation-human-review-and-active-learning-2dpa",
-          "points": 0
-        }
-      ],
-      "price": 1837
-    },
-    {
-      "symbol": "SORA",
-      "label": "AI Video Generation",
-      "emerging": false,
-      "stage": "COOLING",
-      "signal": "SELL",
-      "dailyChangePct": -22,
-      "saturationPct": 36,
-      "devVelocityPct": -27,
-      "hypeVelocityPct": 1,
-      "postingWindowDays": 28,
-      "confidence": "medium",
-      "breakdown": {
-        "huggingface": 1
-      },
-      "news": {
-        "now": 4,
-        "base": 13
-      },
-      "evidence": [
-        {
-          "source": "huggingface",
-          "title": "Lightricks/LTX-2.5",
-          "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "points": 15335
-        }
-      ],
-      "price": 1802
-    },
-    {
-      "symbol": "SLM",
-      "label": "Small Language Models",
-      "emerging": false,
-      "stage": "COOLING",
-      "signal": "SELL",
-      "dailyChangePct": -10,
-      "saturationPct": 10,
-      "devVelocityPct": -8,
+      "dailyChangePct": 36,
+      "saturationPct": 0,
+      "devVelocityPct": 40,
       "hypeVelocityPct": -6,
-      "postingWindowDays": 58,
-      "confidence": "low",
-      "breakdown": {
-        "hackernews": 1,
-        "devto": 1
-      },
-      "news": {
-        "now": 1,
-        "base": 7
-      },
-      "evidence": [
-        {
-          "source": "hackernews",
-          "title": "Show HN: Private email drafting aid that runs a language model in your browser",
-          "url": "https://www.noneuclidianspace.com/posts/introducing-draftflow/",
-          "points": 1
-        },
-        {
-          "source": "devto",
-          "title": "Atom Zero 4.12.0: exact-skill tools and a chat correction that passed a fresh gate",
-          "url": "https://dev.to/mycute_97b39c4e34027570f9/atom-zero-4120-exact-skill-tools-and-a-chat-correction-that-passed-a-fresh-gate-17m1",
-          "points": 0
-        }
-      ],
-      "price": 1692
-    },
-    {
-      "symbol": "KVCACHE",
-      "label": "KV-Cache Optimization",
-      "emerging": false,
-      "stage": "COOLING",
-      "signal": "SELL",
-      "dailyChangePct": -24,
-      "saturationPct": 10,
-      "devVelocityPct": -19,
-      "hypeVelocityPct": -19,
-      "postingWindowDays": 58,
-      "confidence": "low",
-      "breakdown": {
-        "hackernews": 1,
-        "devto": 1
-      },
-      "news": {
-        "now": 1,
-        "base": 16
-      },
-      "evidence": [
-        {
-          "source": "hackernews",
-          "title": "Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels",
-          "url": "https://github.com/rithvik-708/turbo.cpp",
-          "points": 3
-        },
-        {
-          "source": "devto",
-          "title": "How Grouped-Query and Latent Attention Shrink an LLM's KV Cache",
-          "url": "https://dev.to/theaicommit/how-grouped-query-and-latent-attention-shrink-an-llms-kv-cache-4m23",
-          "points": 0
-        }
-      ],
-      "price": 1692
-    },
-    {
-      "symbol": "WORLDMODEL",
-      "label": "World Models",
-      "emerging": false,
-      "stage": "COOLING",
-      "signal": "SELL",
-      "dailyChangePct": -29,
-      "saturationPct": 42,
-      "devVelocityPct": -33,
-      "hypeVelocityPct": -5,
-      "postingWindowDays": 26,
-      "confidence": "medium",
-      "breakdown": {
-        "hackernews": 1
-      },
-      "news": {
-        "now": 4,
-        "base": 18
-      },
-      "evidence": [
-        {
-          "source": "hackernews",
-          "title": "A World Model Generator for Enterprise Computer Use",
-          "url": "https://www.sola.ai/articles/world-model-generator",
-          "points": 1
-        }
-      ],
-      "price": 1663
-    },
-    {
-      "symbol": "EMBEDDINGS",
-      "label": "Embeddings",
-      "emerging": false,
-      "stage": "COOLING",
-      "signal": "SELL",
-      "dailyChangePct": -27,
-      "saturationPct": 5,
-      "devVelocityPct": -27,
-      "hypeVelocityPct": -2,
       "postingWindowDays": 60,
       "confidence": "low",
       "breakdown": {
         "hackernews": 1,
-        "devto": 1,
-        "youtube": 1
+        "huggingface": 1,
+        "devto": 1
       },
       "news": {
         "now": 0,
@@ -1843,77 +1562,138 @@
       },
       "evidence": [
         {
-          "source": "devto",
-          "title": "Vectorless RAG: Can We Build RAG Without a Vector Database?",
-          "url": "https://dev.to/janmejaisingh/vectorless-rag-can-we-build-rag-without-a-vector-database-3m67",
-          "points": 6
+          "source": "huggingface",
+          "title": "SteelmanLabs/Dexter-1-0.8B",
+          "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+          "points": 235
         },
         {
           "source": "hackernews",
-          "title": "Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels",
-          "url": "https://github.com/rithvik-708/turbo.cpp",
-          "points": 3
+          "title": "Agent-desktop: Computer use for AI agents",
+          "url": "https://github.com/vercel-labs/agent-desktop",
+          "points": 1
+        },
+        {
+          "source": "devto",
+          "title": "Reducing UI Context by 85%: What I Learned Building a Computer-Use MCP Server",
+          "url": "https://dev.to/dibbed/reducing-ui-context-by-85-what-i-learned-building-a-computer-use-mcp-server-4kjk",
+          "points": 0
         }
       ],
-      "price": 1649
+      "price": 1989
     },
     {
-      "symbol": "REASONING",
-      "label": "Reasoning Models",
+      "symbol": "SORA",
+      "label": "AI Video Generation",
       "emerging": false,
       "stage": "COOLING",
       "signal": "SELL",
-      "dailyChangePct": -23,
-      "saturationPct": 35,
-      "devVelocityPct": -31,
-      "hypeVelocityPct": 11,
-      "postingWindowDays": 16,
+      "dailyChangePct": -13,
+      "saturationPct": 6,
+      "devVelocityPct": -7,
+      "hypeVelocityPct": -20,
+      "postingWindowDays": 60,
       "confidence": "low",
       "breakdown": {
-        "hackernews": 1
+        "huggingface": 2
       },
       "news": {
-        "now": 3,
-        "base": 4
+        "now": 1,
+        "base": 17
       },
       "evidence": [
         {
-          "source": "hackernews",
-          "title": "Why quantized reasoning models get stuck in infinite loops",
-          "url": "https://arxiv.org/abs/2612.11997",
-          "points": 2
+          "source": "huggingface",
+          "title": "Lightricks/LTX-2.5",
+          "url": "https://huggingface.co/Lightricks/LTX-2.5",
+          "points": 15449
+        },
+        {
+          "source": "huggingface",
+          "title": "MiniMaxAI/MiniMax-H3",
+          "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
+          "points": 7222
         }
       ],
-      "price": 1575
+      "price": 1947
     },
     {
-      "symbol": "AGI",
-      "label": "AGI / Superintelligence",
+      "symbol": "DISTILL",
+      "label": "Distillation",
       "emerging": false,
-      "stage": "EMBRYO",
-      "signal": "STRONG_BUY",
-      "dailyChangePct": 9,
-      "saturationPct": 26,
-      "devVelocityPct": 14,
-      "hypeVelocityPct": -3,
-      "postingWindowDays": 42,
+      "stage": "COOLING",
+      "signal": "SELL",
+      "dailyChangePct": -18,
+      "saturationPct": 14,
+      "devVelocityPct": -17,
+      "hypeVelocityPct": -9,
+      "postingWindowDays": 54,
       "confidence": "low",
       "breakdown": {
-        "hackernews": 1
+        "hackernews": 1,
+        "huggingface": 1
       },
       "news": {
         "now": 2,
-        "base": 9
+        "base": 13
       },
       "evidence": [
         {
+          "source": "huggingface",
+          "title": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+          "url": "https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+          "points": 426
+        },
+        {
           "source": "hackernews",
-          "title": "Ask HN: How do you stay up-to-date on current events and discourse within China?",
-          "url": "https://news.ycombinator.com/item?id=50867587",
-          "points": 1
+          "title": "Show HN: Private email drafting aid that runs a language model in your browser",
+          "url": "https://www.noneuclidianspace.com/posts/introducing-draftflow/",
+          "points": 2
         }
       ],
-      "price": 1480
+      "price": 1905
+    },
+    {
+      "symbol": "TOOLCALL",
+      "label": "Tool / Function Calling",
+      "emerging": false,
+      "stage": "EMBRYO",
+      "signal": "STRONG_BUY",
+      "dailyChangePct": 0,
+      "saturationPct": 0,
+      "devVelocityPct": 4,
+      "hypeVelocityPct": -11,
+      "postingWindowDays": 60,
+      "confidence": "low",
+      "breakdown": {
+        "huggingface": 1,
+        "devto": 2
+      },
+      "news": {
+        "now": 0,
+        "base": 6
+      },
+      "evidence": [
+        {
+          "source": "huggingface",
+          "title": "oracomputing/Qwen4-35B-A3B-Ora-GGUF",
+          "url": "https://huggingface.co/oracomputing/Qwen4-35B-A3B-Ora-GGUF",
+          "points": 189
+        },
+        {
+          "source": "devto",
+          "title": "How AI Agents Work: From Prompt to Plane Ticket, in Five Layers",
+          "url": "https://dev.to/thebytemechanics/how-ai-agents-work-from-prompt-to-plane-ticket-in-five-layers-3aek",
+          "points": 2
+        },
+        {
+          "source": "devto",
+          "title": "Valid JSON, Wrong Answer: Gemini Structured Output and Function Calling, Measured",
+          "url": "https://dev.to/danielsamfdo/valid-json-wrong-answer-gemini-structured-output-and-function-calling-measured-2k79",
+          "points": 0
+        }
+      ],
+      "price": 1847
     },
     {
       "symbol": "VOICE",
@@ -1921,57 +1701,159 @@
       "emerging": false,
       "stage": "EMBRYO",
       "signal": "STRONG_BUY",
-      "dailyChangePct": 6,
-      "saturationPct": 26,
-      "devVelocityPct": 13,
-      "hypeVelocityPct": -6,
-      "postingWindowDays": 42,
+      "dailyChangePct": 24,
+      "saturationPct": 0,
+      "devVelocityPct": 33,
+      "hypeVelocityPct": -13,
+      "postingWindowDays": 60,
       "confidence": "low",
       "breakdown": {
-        "hackernews": 1
+        "hackernews": 1,
+        "huggingface": 1
       },
       "news": {
-        "now": 2,
-        "base": 11
+        "now": 0,
+        "base": 7
+      },
+      "evidence": [
+        {
+          "source": "huggingface",
+          "title": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+          "url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+          "points": 130
+        },
+        {
+          "source": "hackernews",
+          "title": "Voice agents with speech-to-speech speed and the cascade flexibility [video]",
+          "url": "https://www.youtube.com/watch?v=vuX5gpiRUpU",
+          "points": 1
+        }
+      ],
+      "price": 1772
+    },
+    {
+      "symbol": "KVCACHE",
+      "label": "KV-Cache Optimization",
+      "emerging": false,
+      "stage": "COOLING",
+      "signal": "SELL",
+      "dailyChangePct": -28,
+      "saturationPct": 0,
+      "devVelocityPct": -19,
+      "hypeVelocityPct": -28,
+      "postingWindowDays": 60,
+      "confidence": "low",
+      "breakdown": {
+        "hackernews": 1,
+        "devto": 1
+      },
+      "news": {
+        "now": 0,
+        "base": 18
       },
       "evidence": [
         {
           "source": "hackernews",
-          "title": "Venus, a new TTS model for voice agent, 4.64 out of 5 on NISQA",
-          "url": "https://twitter.com/Scobleizer/status/2131350135863132246",
-          "points": 2
+          "title": "Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels",
+          "url": "https://github.com/rithvik-708/turbo.cpp",
+          "points": 3
+        },
+        {
+          "source": "devto",
+          "title": "What is FlashAttention and does it speed up training and inference?",
+          "url": "https://dev.to/viswaretas_kotra/what-is-flashattention-and-does-it-speed-up-training-and-inference-2i00",
+          "points": 0
         }
       ],
       "price": 1480
     },
     {
-      "symbol": "DIFFUSIONLLM",
-      "label": "Diffusion LLMs",
+      "symbol": "AGI",
+      "label": "AGI / Superintelligence",
       "emerging": false,
       "stage": "EMBRYO",
       "signal": "STRONG_BUY",
-      "dailyChangePct": 14,
-      "saturationPct": 26,
-      "devVelocityPct": 6,
-      "hypeVelocityPct": 13,
-      "postingWindowDays": 18,
+      "dailyChangePct": 3,
+      "saturationPct": 35,
+      "devVelocityPct": 2,
+      "hypeVelocityPct": 2,
+      "postingWindowDays": 27,
       "confidence": "low",
       "breakdown": {
         "hackernews": 1
       },
       "news": {
-        "now": 2,
-        "base": 0
+        "now": 3,
+        "base": 9
       },
       "evidence": [
         {
           "source": "hackernews",
-          "title": "Switzerland's first diffusion language model built for reasoning",
-          "url": "https://basil.rhinelab.ai/",
+          "title": "Alan's conservative countdown to AGI reaches 100%",
+          "url": "https://lifearchitect.ai/agi/",
           "points": 1
         }
       ],
-      "price": 1480
+      "price": 1453
+    },
+    {
+      "symbol": "LARGELANGUAG",
+      "label": "Large Language",
+      "emerging": true,
+      "stage": "EMBRYO",
+      "signal": "STRONG_BUY",
+      "dailyChangePct": 32,
+      "saturationPct": 31,
+      "devVelocityPct": 29,
+      "hypeVelocityPct": 10,
+      "postingWindowDays": 19,
+      "confidence": "medium",
+      "breakdown": {
+        "hackernews": 1,
+        "youtube": 5
+      },
+      "news": {
+        "now": 0,
+        "base": 3
+      },
+      "evidence": [
+        {
+          "source": "hackernews",
+          "title": "Sparse Reward Subsystem in Large Language Models",
+          "url": "https://arxiv.org/abs/2602.00986",
+          "points": 5
+        }
+      ],
+      "price": 1410
+    },
+    {
+      "symbol": "MISTRAL",
+      "label": "Mistral",
+      "emerging": false,
+      "stage": "COOLING",
+      "signal": "SELL",
+      "dailyChangePct": -5,
+      "saturationPct": 55,
+      "devVelocityPct": -6,
+      "hypeVelocityPct": -1,
+      "postingWindowDays": 13,
+      "confidence": "medium",
+      "breakdown": {
+        "devto": 1
+      },
+      "news": {
+        "now": 4,
+        "base": 15
+      },
+      "evidence": [
+        {
+          "source": "devto",
+          "title": "AI Model Pricing & Usage-Limit Changelog (Oct–Dec 2026): Every Verified Change Across OpenAI, Anthropic, Google, Mistral, and xAI",
+          "url": "https://dev.to/aibriefingnews/ai-model-pricing-usage-limit-changelog-oct-dec-2026-every-verified-change-across-openai-5179",
+          "points": 0
+        }
+      ],
+      "price": 1346
     },
     {
       "symbol": "LLAMA",
@@ -1997,56 +1879,108 @@
           "source": "huggingface",
           "title": "meta-llama/Meta-Llama-3-8B-Instruct",
           "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
-          "points": 7209
+          "points": 7261
         }
       ],
-      "price": 1448
+      "price": 1336
     },
     {
-      "symbol": "VECTORDB",
-      "label": "Vector Databases",
+      "symbol": "EMBEDDINGS",
+      "label": "Embeddings",
       "emerging": false,
-      "stage": "EMBRYO",
-      "signal": "STRONG_BUY",
-      "dailyChangePct": 25,
-      "saturationPct": 7,
-      "devVelocityPct": 24,
-      "hypeVelocityPct": 4,
-      "postingWindowDays": 45,
+      "stage": "COOLING",
+      "signal": "SELL",
+      "dailyChangePct": -37,
+      "saturationPct": 8,
+      "devVelocityPct": -37,
+      "hypeVelocityPct": -2,
+      "postingWindowDays": 60,
       "confidence": "low",
       "breakdown": {
-        "devto": 2,
+        "hackernews": 1,
         "youtube": 1
       },
       "news": {
         "now": 0,
-        "base": 0
+        "base": 3
+      },
+      "evidence": [
+        {
+          "source": "hackernews",
+          "title": "Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels",
+          "url": "https://github.com/rithvik-708/turbo.cpp",
+          "points": 3
+        }
+      ],
+      "price": 1224
+    },
+    {
+      "symbol": "SLM",
+      "label": "Small Language Models",
+      "emerging": false,
+      "stage": "COOLING",
+      "signal": "SELL",
+      "dailyChangePct": -24,
+      "saturationPct": 0,
+      "devVelocityPct": -19,
+      "hypeVelocityPct": -13,
+      "postingWindowDays": 60,
+      "confidence": "low",
+      "breakdown": {
+        "hackernews": 1
+      },
+      "news": {
+        "now": 0,
+        "base": 7
+      },
+      "evidence": [
+        {
+          "source": "hackernews",
+          "title": "Show HN: Private email drafting aid that runs a language model in your browser",
+          "url": "https://www.noneuclidianspace.com/posts/introducing-draftflow/",
+          "points": 2
+        }
+      ],
+      "price": 1173
+    },
+    {
+      "symbol": "MEMORY",
+      "label": "Agent Memory",
+      "emerging": false,
+      "stage": "COOLING",
+      "signal": "SELL",
+      "dailyChangePct": -19,
+      "saturationPct": 37,
+      "devVelocityPct": -19,
+      "hypeVelocityPct": -6,
+      "postingWindowDays": 31,
+      "confidence": "low",
+      "breakdown": {
+        "devto": 1
+      },
+      "news": {
+        "now": 2,
+        "base": 11
       },
       "evidence": [
         {
           "source": "devto",
-          "title": "Vectorless RAG: Can We Build RAG Without a Vector Database?",
-          "url": "https://dev.to/janmejaisingh/vectorless-rag-can-we-build-rag-without-a-vector-database-3m67",
-          "points": 6
-        },
-        {
-          "source": "devto",
-          "title": "Qdrant vs Pinecone: Who Should Own Your Retrieval Layer?",
-          "url": "https://dev.to/neticslabs/qdrant-vs-pinecone-who-should-own-your-retrieval-layer-1p9g",
+          "title": "Why we put our AI agents' memory in plain Markdown files on your computer",
+          "url": "https://dev.to/philip_incredible/why-we-put-our-ai-agents-memory-in-plain-markdown-files-on-your-computer-3o68",
           "points": 0
         }
       ],
-      "price": 1442
+      "price": 1149
     },
     {
-      "symbol": "TOOLCALL",
-      "label": "Tool / Function Calling",
+      "symbol": "REASONING",
+      "label": "Reasoning Models",
       "emerging": false,
       "stage": "COOLING",
       "signal": "SELL",
-      "dailyChangePct": -31,
+      "dailyChangePct": -42,
       "saturationPct": 23,
-      "devVelocityPct": -31,
+      "devVelocityPct": -42,
       "hypeVelocityPct": -6,
       "postingWindowDays": 45,
       "confidence": "low",
@@ -2060,12 +1994,42 @@
       "evidence": [
         {
           "source": "devto",
-          "title": "Comparing LoRA Fine-tuning, Zero-shot and Few-shot Prompting for Tool Calling",
-          "url": "https://dev.to/kerem_bozgan_584641d2d8e0/comparing-lora-fine-tuning-zero-shot-and-few-shot-prompting-for-tool-calling-1gdo",
+          "title": "Why Your AI Agent Evaluations Are Bad Statistics",
+          "url": "https://dev.to/harpreetsahota/why-your-ai-agent-evaluations-are-bad-statistics-540a",
+          "points": 2
+        }
+      ],
+      "price": 1037
+    },
+    {
+      "symbol": "VECTORDB",
+      "label": "Vector Databases",
+      "emerging": false,
+      "stage": "EMBRYO",
+      "signal": "STRONG_BUY",
+      "dailyChangePct": 10,
+      "saturationPct": 13,
+      "devVelocityPct": 10,
+      "hypeVelocityPct": 2,
+      "postingWindowDays": 48,
+      "confidence": "low",
+      "breakdown": {
+        "devto": 1,
+        "youtube": 1
+      },
+      "news": {
+        "now": 0,
+        "base": 1
+      },
+      "evidence": [
+        {
+          "source": "devto",
+          "title": "AWS Data Engineer Associate (DEA-C01) Notes #10: ML and GenAI for Data Engineers (Feature Store, Bedrock, RAG, Vector Stores)",
+          "url": "https://dev.to/techmahato/aws-data-engineer-associate-dea-c01-notes-10-ml-and-genai-for-data-engineers-feature-store-2j40",
           "points": 0
         }
       ],
-      "price": 1124
+      "price": 976
     },
     {
       "symbol": "RL",
@@ -2073,39 +2037,88 @@
       "emerging": false,
       "stage": "COOLING",
       "signal": "SELL",
-      "dailyChangePct": -59,
+      "dailyChangePct": -44,
       "saturationPct": 0,
-      "devVelocityPct": -59,
+      "devVelocityPct": -44,
       "hypeVelocityPct": 0,
       "postingWindowDays": 60,
       "confidence": "low",
-      "breakdown": {},
+      "breakdown": {
+        "devto": 1
+      },
       "news": {
         "now": 0,
         "base": 0
       },
+      "evidence": [
+        {
+          "source": "devto",
+          "title": "How LLMs Are Built and Run: Training, RLHF, GPUs and Inference Explained",
+          "url": "https://dev.to/rodgerslabs/how-llms-are-built-and-run-training-rlhf-gpus-and-inference-explained-2fg6",
+          "points": 0
+        }
+      ],
+      "price": 911
+    },
+    {
+      "symbol": "DIFFUSIONLLM",
+      "label": "Diffusion LLMs",
+      "emerging": false,
+      "stage": "DEAD",
+      "signal": "RUG",
+      "dailyChangePct": -26,
+      "saturationPct": 100,
+      "devVelocityPct": -30,
+      "hypeVelocityPct": 3,
+      "postingWindowDays": 0,
+      "confidence": "low",
+      "breakdown": {},
+      "news": {
+        "now": 1,
+        "base": 2
+      },
       "evidence": [],
-      "price": 12
+      "price": 504
+    },
+    {
+      "symbol": "WORLDMODEL",
+      "label": "World Models",
+      "emerging": false,
+      "stage": "DEAD",
+      "signal": "RUG",
+      "dailyChangePct": -60,
+      "saturationPct": 100,
+      "devVelocityPct": -58,
+      "hypeVelocityPct": -21,
+      "postingWindowDays": 0,
+      "confidence": "low",
+      "breakdown": {},
+      "news": {
+        "now": 1,
+        "base": 18
+      },
+      "evidence": [],
+      "price": 504
     },
     {
       "symbol": "SYNTHDATA",
       "label": "Synthetic Data",
       "emerging": false,
-      "stage": "COOLING",
-      "signal": "SELL",
-      "dailyChangePct": -50,
-      "saturationPct": 0,
+      "stage": "DEAD",
+      "signal": "RUG",
+      "dailyChangePct": -44,
+      "saturationPct": 100,
       "devVelocityPct": -48,
-      "hypeVelocityPct": -6,
-      "postingWindowDays": 60,
+      "hypeVelocityPct": 3,
+      "postingWindowDays": 0,
       "confidence": "low",
       "breakdown": {},
       "news": {
-        "now": 0,
-        "base": 3
+        "now": 1,
+        "base": 2
       },
       "evidence": [],
-      "price": 12
+      "price": 504
     },
     {
       "symbol": "MAMBA",
